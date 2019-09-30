@@ -1,1 +1,1 @@
-[Dosage Sensitivity](Dosage-Sensitivity.md)
+[Dosage Sensitivity](Dosage-Sensitivity)
