@@ -1,2 +1,4 @@
 # ClinGen Website Search (v4.X)
-Welcome to the website-knowledge-experience wiki!
+Everything you wanted to know about how ClinGen Website Search (v4.X) works and what's on the pages.
+
+[Dosage Sensitivity](Dosage-Sensitivity)  

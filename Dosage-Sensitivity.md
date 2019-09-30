@@ -90,6 +90,8 @@ Views &amp; Partials:
 - /resources/views/gene-dosage/show.blade.php
 Coming soon
 
+***
+
 # Curation Details
 Views &amp; Partials: 
 - /resources/views/gene-dosage/show.blade.php
@@ -101,15 +103,21 @@ Coming soon
 ## Region Curation
 Coming soon
 
+***
+
 # Reports
 Views &amp; Partials: 
 - /resources/views/gene-dosage/reports.blade.php
 Coming soon
 
+***
+
 # Stats
 Views &amp; Partials: 
 - /resources/views/gene-dosage/stats.blade.php
 Coming soon
+
+***
 
 # Downloads
 Views &amp; Partials: 
