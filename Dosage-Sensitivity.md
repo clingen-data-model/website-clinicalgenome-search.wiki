@@ -9,8 +9,6 @@ THIS IS A TEST - From Local
 - [Downloads](#Downloads)
 
 ***
-***
-***
 
 # Curation List
 Views &amp; Partials: 
