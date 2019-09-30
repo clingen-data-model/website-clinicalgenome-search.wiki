@@ -1,10 +1,7 @@
 # Gene Dosage
 The purpose of this page is to outline the main pages and core features each page contains. 
-<<<<<<< HEAD
+THIS IS A TEST - From Local
 
-=======
-THIS IS A TEST
->>>>>>> a3a5972d7a3bf7d1fe503bf45d49d23b6ca7f4bd
 
 ## Gene Dosage - Curation List
 Views &amp; Partials: 
