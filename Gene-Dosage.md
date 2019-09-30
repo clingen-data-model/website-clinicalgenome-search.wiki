@@ -7,7 +7,10 @@ THIS IS A TEST - From Local
 Views &amp; Partials: 
 - /resources/views/gene-dosage/index.blade.php
 
-### Feature - Facts
+### Features
+
+### Diagram
+[[/images/searchv4-dosage-index-results-rev1/Slide1.jpg]]
 
 #### 1
 
