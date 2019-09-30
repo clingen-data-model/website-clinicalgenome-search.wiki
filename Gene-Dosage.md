@@ -1,9 +1,9 @@
-# Gene Dosage
+# Dosage Sensitivity 
 The purpose of this page is to outline the main pages and core features each page contains. 
 THIS IS A TEST - From Local
 
 
-## Gene Dosage - Curation List
+## Dosage Sensitivity - Curation List
 Views &amp; Partials: 
 - /resources/views/gene-dosage/index.blade.php
 
@@ -12,7 +12,7 @@ Views &amp; Partials:
 ### Diagram
 [![Dosage Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
-#### 1
+#### 1 
 
 
 #### 2
@@ -65,7 +65,7 @@ Views &amp; Partials:
 - /resources/views/gene-dosage/show.blade.php
 Coming soon
 
-## Gene Dosage - Curation Details
+## Dosage Sensitivity  - Curation Details
 Views &amp; Partials: 
 - /resources/views/gene-dosage/show.blade.php
 Coming soon
@@ -76,17 +76,17 @@ Coming soon
 ### Region Curation
 Coming soon
 
-## Gene Dosage - Reports
+## Dosage Sensitivity - Reports
 Views &amp; Partials: 
 - /resources/views/gene-dosage/reports.blade.php
 Coming soon
 
-## Gene Dosage - Stats Display
+## Dosage Sensitivity - Stats Display
 Views &amp; Partials: 
 - /resources/views/gene-dosage/stats.blade.php
 Coming soon
 
-## Gene Dosage - Download Display
+## Dosage Sensitivity - Download Display
 Views &amp; Partials: 
 - /resources/views/gene-dosage/downloads.blade.php
 Coming soon
