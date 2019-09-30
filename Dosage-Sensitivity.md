@@ -1,48 +1,47 @@
-# Dosage Sensitivity 
 The purpose of this page is to outline the main pages and core features each page contains. 
 THIS IS A TEST - From Local
 
 
-## Dosage Sensitivity - Curation List
+# Dosage Sensitivity - Curation List
 Views &amp; Partials: 
 - /resources/views/gene-dosage/index.blade.php
 
-### Features
+## Features
 
-### Diagram
+## Diagram
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
-#### #1. + #2. Curation Totals
+### #1. + #2. Curation Totals
 
 
-#### #3. Filters
+### #3. Filters
 
 
-#### #4. Filter Match Results
+### #4. Filter Match Results
 
 
-#### #5. Gene/Region
+### #5. Gene/Region
 
 
-#### #6. Location
+### #6. Location
 
 
-#### #7. Haploinsufficiency Score
+### #7. Haploinsufficiency Score
 
 
-#### #8. Triplosensitivity Score
+### #8. Triplosensitivity Score
 
 
-#### #9. Other curation by ClinGen
+### #9. Other curation by ClinGen
 
 
-#### #10. OMIM Morbid 
+### #10. OMIM Morbid 
 
 
-#### #11. OMIM
+### #11. OMIM
 
 
-#### #12. DECIPER Haploinsufficiency Score (HI index)
+### #12. DECIPER Haploinsufficiency Score (HI index)
 
 Over 17,000 protein coding genes have been scored according to their predicted probability of exhibiting haploinsufficiency. These predictions are generated using a classification model trained on two datasets:
 
@@ -52,7 +51,7 @@ Over 17,000 protein coding genes have been scored according to their predicted p
 - The manuscript describing the generation and validation of these haploinsufficiency predictions (Huang et al) is published in PLoS Genetics. Updated predictions of haploinsufficiency can be downloaded from our data download page.
 https://decipher.sanger.ac.uk/about#downloads/data
 
-#### #13. ExAC Loss Intolerance (pLI)
+### #13. ExAC Loss Intolerance (pLI)
 
 The Exome Aggregation Consortium (ExAC) has computed a score called pLI, which indicates the probability that a gene is intolerant to a Loss of Function (LoF) mutation. This analysis is based on high-quality exome sequence data for 60,706 individuals of diverse ethnicities.
 
@@ -67,44 +66,44 @@ The pLI score is the probability that a given gene falls into the Haploinsuffici
 The manuscript describing this dataset and analysis (Lek et al.) is published in Nature.
 http://exac.broadinstitute.org/
 
-#### #14. Last Reviewed
+### #14. Last Reviewed
 
 
-#### #15. Curation Row - Gene
+### #15. Curation Row - Gene
 
 
-#### #16. Curation Row - Region
+### #16. Curation Row - Region
 
-#### #17. Pagination
+### #17. Pagination
 
 
-### Feature - Curation List Filtering &amp; Sorting
+## Feature - Curation List Filtering &amp; Sorting
 Views &amp; Partials: 
 - /resources/views/gene-dosage/show.blade.php
 Coming soon
 
-## Dosage Sensitivity  - Curation Details
+# Dosage Sensitivity  - Curation Details
 Views &amp; Partials: 
 - /resources/views/gene-dosage/show.blade.php
 Coming soon
 
-### Gene Curation
+## Gene Curation
 Coming soon
 
-### Region Curation
+## Region Curation
 Coming soon
 
-## Dosage Sensitivity - Reports
+# Dosage Sensitivity - Reports
 Views &amp; Partials: 
 - /resources/views/gene-dosage/reports.blade.php
 Coming soon
 
-## Dosage Sensitivity - Stats Display
+# Dosage Sensitivity - Stats Display
 Views &amp; Partials: 
 - /resources/views/gene-dosage/stats.blade.php
 Coming soon
 
-## Dosage Sensitivity - Download Display
+# Dosage Sensitivity - Download Display
 Views &amp; Partials: 
 - /resources/views/gene-dosage/downloads.blade.php
 Coming soon
