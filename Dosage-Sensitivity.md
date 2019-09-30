@@ -1,8 +1,15 @@
 The purpose of this page is to outline the main pages and core features each page contains. 
 THIS IS A TEST - From Local
 
+*Table of contents*
+- Curation List
+- Curation Details
+- Reports
+- Stats
+- Downloads
 
-# Dosage Sensitivity - Curation List
+
+# Curation List
 Views &amp; Partials: 
 - /resources/views/gene-dosage/index.blade.php
 
@@ -82,7 +89,7 @@ Views &amp; Partials:
 - /resources/views/gene-dosage/show.blade.php
 Coming soon
 
-# Dosage Sensitivity  - Curation Details
+# Curation Details
 Views &amp; Partials: 
 - /resources/views/gene-dosage/show.blade.php
 Coming soon
@@ -93,17 +100,17 @@ Coming soon
 ## Region Curation
 Coming soon
 
-# Dosage Sensitivity - Reports
+# Reports
 Views &amp; Partials: 
 - /resources/views/gene-dosage/reports.blade.php
 Coming soon
 
-# Dosage Sensitivity - Stats Display
+# Stats
 Views &amp; Partials: 
 - /resources/views/gene-dosage/stats.blade.php
 Coming soon
 
-# Dosage Sensitivity - Download Display
+# Downloads
 Views &amp; Partials: 
 - /resources/views/gene-dosage/downloads.blade.php
 Coming soon
