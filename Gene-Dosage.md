@@ -10,7 +10,7 @@ Views &amp; Partials:
 ### Features
 
 ### Diagram
-![Dosage Curation List](/images/searchv4-dosage-index-results-rev1/Slide1.jpeg)
+![Dosage Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)
 
 #### 1
 
