@@ -12,7 +12,7 @@ Views &amp; Partials:
 ### Diagram
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
-#### #1. &amp; #2. Curation Totals
+#### #1. + #2. Curation Totals
 
 
 #### #3. Filters
