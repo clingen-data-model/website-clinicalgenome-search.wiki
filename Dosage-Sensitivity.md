@@ -1,6 +1,8 @@
 The purpose of this page is to outline the main pages and core features each page contains. 
 THIS IS A TEST - From Local
 
+***
+
 **Table of contents**
 - [Curation List](#Curation-List)
 - [Curation Details](#Curation-Details)
@@ -11,10 +13,6 @@ THIS IS A TEST - From Local
 ***
 
 # Curation List
-Views &amp; Partials: 
-- /resources/views/gene-dosage/index.blade.php
-
-## Features
 
 ## Diagram
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
@@ -86,16 +84,16 @@ http://exac.broadinstitute.org/
 
 
 ## Feature - Curation List Filtering &amp; Sorting
-Views &amp; Partials: 
-- /resources/views/gene-dosage/show.blade.php
+**Views &amp; Partials:**
 Coming soon
+- /resources/views/gene-dosage/show.blade.php
 
 ***
 
 # Curation Details
-Views &amp; Partials: 
-- /resources/views/gene-dosage/show.blade.php
 Coming soon
+**Views &amp; Partials:**
+- /resources/views/gene-dosage/show.blade.php
 
 ## Gene Curation
 Coming soon
@@ -106,20 +104,20 @@ Coming soon
 ***
 
 # Reports
-Views &amp; Partials: 
-- /resources/views/gene-dosage/reports.blade.php
 Coming soon
+**Views &amp; Partials:**
+- /resources/views/gene-dosage/reports.blade.php
 
 ***
 
 # Stats
-Views &amp; Partials: 
-- /resources/views/gene-dosage/stats.blade.php
 Coming soon
+**Views &amp; Partials:**
+- /resources/views/gene-dosage/stats.blade.php
 
 ***
 
 # Downloads
-Views &amp; Partials: 
-- /resources/views/gene-dosage/downloads.blade.php
 Coming soon
+**Views &amp; Partials:**
+- /resources/views/gene-dosage/downloads.blade.php
