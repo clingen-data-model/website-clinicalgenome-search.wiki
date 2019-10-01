@@ -85,7 +85,7 @@ This area of the user experience provide visitors with three key features
 - The API should return the filters that were used along with the results.  This ensures the the UX display reflects the filters the API used.  If filters were not used or not available the UX would be able to info the user and log the discrepancy for review.
 
 ### #5. Gene/Region
-This block (column) informs the visitor the gene or region that the curation was performed for.  This is the most important data to be displayed.
+This block (column) informs the visitor the gene or region that the curation was performed for.  This is the most important data to be displayed. This block is also the main clickable area for users to continue to the curation details.
 
 **Option 1 (For consideration)**  
 This option has the API return the total curations along with totals based on each type of curation.
@@ -270,27 +270,98 @@ This block (column) allows the user to quickly see if other curations have been 
 | clingen>total | The total number of active (publicly available) curations other curation activities.  This number should exclude curations for Dosage |
 | clingen>activity | This object contains all of the curation activities that have done curations |
 | clingen>activity>XXXXXXXX[] | The key informs the curation activity and the array allows one or more curations to be provided. |
-| clingen>activity>XXXXXXXX>iri | This is the IRI to allow the UX to link directly to the curation |
-| clingen>activity>XXXXXXXX>gene | The gene symbol NOTE: this could be derived from other data in the main object if needed |
-| clingen>activity>XXXXXXXX>gene>curie | The compact IRI for the gene |
-| clingen>activity>XXXXXXXX>gene>label | The gene symbol |
-| clingen>activity>XXXXXXXX>region>curie | The compact IRI for the region |
-| clingen>activity>XXXXXXXX>region>label | The region coordinates |
-| clingen>activity>XXXXXXXX>disease>curie | The compact IRI for the condition |
-| clingen>activity>XXXXXXXX>disease>label | The disease label |
-| clingen>activity>XXXXXXXX>moi>curie | The compact IRI for the mode of inheritance |
-| clingen>activity>XXXXXXXX>moi>label | The mode of inheritance label |
+| clingen>activity>XXXXXXXX[]>iri | This is the IRI to allow the UX to link directly to the curation |
+| clingen>activity>XXXXXXXX[]>gene | The gene symbol NOTE: this could be derived from other data in the main object if needed |
+| clingen>activity>XXXXXXXX[]>gene>curie | The compact IRI for the gene |
+| clingen>activity>XXXXXXXX[]>gene>label | The gene symbol |
+| clingen>activity>XXXXXXXX[]>region>curie | The compact IRI for the region |
+| clingen>activity>XXXXXXXX[]>region>label | The region coordinates |
+| clingen>activity>XXXXXXXX[]>disease>curie | The compact IRI for the condition |
+| clingen>activity>XXXXXXXX[]>disease>label | The disease label |
+| clingen>activity>XXXXXXXX[]>moi>curie | The compact IRI for the mode of inheritance |
+| clingen>activity>XXXXXXXX[]>moi>label | The mode of inheritance label |
 
 
 ### #10. OMIM Morbid
+This reflects if OMIM if this gene existing in OMIM's Mordid Map. This is helpful for users to know because to allows them to quickly reveal if this gene has relationship(s) with a phenotype.  
 
+The UX will count the number of morbid in the array.
+- IF 0 :: Don't display a check-mark
+- IF 1 :: Display a check-mark and on:hover display the phenotype with links
+- IF 1+ :: Display a check-mark + and on:hover display list of phenotypes with links
+
+> This will be interesting to understand how the API wants to provide this data to support the users request since OMIM data has not been available in the past.  
+
+```
+{
+  "morbid": [
+    {
+      "label": "123 Disease",
+      "curie": "OMIM:1234"
+    },
+    {
+      "label": "ABC Disease",
+      "curie": "OMIM:1234"
+    },
+    {
+      "label": "XZY Disease",
+      "curie": "OMIM:1234"
+    }
+  ]
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| morbid | Placeholder - intended to provide context for the example |
+| morbid[] | This should structure should be able to handle 1+ pieces of data |
+| morbid[]>curie | The compact IRI for the OMIM term |
+| morbid[]>label | The OMIM disease name |
 
 ### #11. OMIM
+This reflects if OMIM if this gene is in OMIM.
+
+> This will be interesting to understand how the API wants to provide this data to support the users request since OMIM data has not been available in the past.  
+
+The UX will check if this OMIM data is available.
+- IF NO :: Don't display a check-mark
+- IF YES :: Display a check-mark and link to OMIM page
+
+```
+{
+  "OMIM": {
+    "label": "XZY Disease",
+    "curie": "MONDO:1234"
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| OMIM | Placeholder - intended to provide context for the example |
+| morbid>curie | The compact IRI for the OMIM gene |
+| morbid>label | The OMIM gene name |
 
 
 ### #12. DECIPER Haploinsufficiency Score (HI index)
+This data is available from Decipher (link below) and the API should use updated knowledge from decipher.
 
-Over 17,000 protein coding genes have been scored according to their predicted probability of exhibiting haploinsufficiency. These predictions are generated using a classification model trained on two datasets:
+```
+{
+  "HIindex": {
+    "value": "61.44%",
+    "source": "Haploinsufficiency Predictions Version 3 (Ni et al). https://decipher.sanger.ac.uk"
+    "last_updated": "2019-10-22T00:00:00.000-02:00"
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| HIindex | Placeholder - intended to provide context for the example |
+| HIindex>value | The value that was assigned |
+| HIindex>source | The description from the BED file so it can referenced as needed |
+| HIindex>last_updated | The last time that the API checked to see if the source was updated |
+
+#### Background If Needed
+Decipher has over 17,000 protein coding genes have been scored according to their predicted probability of exhibiting haploinsufficiency. These predictions are generated using a classification model trained on two datasets:
 
 - known haploinsufficient genes and
 - genes disrupted by unambiguous loss-of-function variants in at least two apparently healthy individuals. The model uses sequence conservation, expression patterns and proximity within a gene network to known haploinsufficient genes as predictor variables. Missing predictor variables are imputed using other gene properties before prediction. Percentages refer to genome-wide percentiles of genes ranked according to their haploinsufficient score.
@@ -299,7 +370,25 @@ Over 17,000 protein coding genes have been scored according to their predicted p
 https://decipher.sanger.ac.uk/about#downloads/data
 
 ### #13. ExAC Loss Intolerance (pLI)
+This data is generated by Exome Aggregation Consortium (ExAC) and the API should use updated knowledge from decipher.  It looks that the data is available at ftp://ftp.broadinstitute.org/pub/ExAC_release/release0.3.1/manuscript_data/
 
+```
+{
+  "pLI": {
+    "value": "1.44%",
+    "source": "ftp://ftp.broadinstitute.org/pub/ExAC_release/release0.3.1/manuscript_data/"
+    "last_updated": "2019-10-22T00:00:00.000-02:00"
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| pLI | Placeholder - intended to provide context for the example |
+| pLI>value | The value that was assigned |
+| pLI>source | Where it was downloaded so it can referenced as needed |
+| pLI>last_updated | The last time that the API checked to see if the source was updated |
+
+#### Background If Needed
 The Exome Aggregation Consortium (ExAC) has computed a score called pLI, which indicates the probability that a gene is intolerant to a Loss of Function (LoF) mutation. This analysis is based on high-quality exome sequence data for 60,706 individuals of diverse ethnicities.
 
 The ExAC consortium used a selection-neutral, sequence-context-based mutational model to compare the observed number of rare variants per gene to an expected number, then quantified deviation from expectation with a Z score (method described in Samocha et al.). To reduce confounding by coding sequence length, for Protein Truncating Variants (PTV) an expectation-maximization algorithm using the observed and expected PTV counts within each gene was used to separate genes into three categories:
@@ -316,12 +405,25 @@ http://exac.broadinstitute.org/
 ### #14. Last Reviewed
 
 
-### #15. Curation Row - Gene
+```
+{
+  "dates": {
+    "created": "2019-10-22T00:00:00.000-02:00",
+    "last_reviewed": "2019-10-22T00:00:00.000-02:00"
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| dates | Placeholder - intended to provide context for the example |
+| dates>created | The date the record was created |
+| dates>last_reviewed | The date the curation was last reviewed |
 
-
-### #16. Curation Row - Region
+### #15. Curation Rows - Gene &amp; Regions
+Each curation will be displayed as a row (or other form factor).  The API should be formatted in a way that is easy to loop through each block of curation data.  Not every data-point outlined above will be needed or available for each curation.
 
 ### #17. Pagination
+The API needs to provide ways to paginate the data that is returned.  This pagination process should have the ability to define the number of records that the user would like displayed.  The APIs pagination functions also need to support how a user will sort/filter the results.
 
 
 ## Feature - Curation List Filtering &amp; Sorting
