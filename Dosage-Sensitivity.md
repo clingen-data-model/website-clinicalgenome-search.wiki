@@ -48,7 +48,7 @@ This option has the API return the total curations along with totals based on ea
 ```
 
 **Option 2 (For consideration)**  
-This option has the API return the totals based on each type of curation.
+This option has the API return the totals based on each type of curation.  The website will then take the data from the API to compute the total.
 
 ```
 {
@@ -59,14 +59,54 @@ This option has the API return the totals based on each type of curation.
 }
 ```
 
-### #3. Filters
+### #3. &amp; #4. Filters &amp; Match Results
+This area of the user experience provide visitors with three key features
+- The ability to see the filter that was set (Teal badge)
+- The quick ability to remove a filter [x]
+- The number of results matched (4)
+- Click and expand the filter area to see all of the possible features (3)
 
+> NOTE: At this time (Oct 1, 2019) the filter capabilities are available. This area of the documentation TDB on how it will interact with the API.
 
-### #4. Filter Match Results
-
+**Items to consider**
+- The UX should be retain what the user input in the filter and thus was sent to the API
+- The API should return the filters that were used along with the results.  This ensures the the UX display reflects the filters the API used.  If filters were not used or not available the UX would be able to info the user and log the discrepancy for review.
 
 ### #5. Gene/Region
+This block (column) informs the visitor the gene or region that the curation was performed for.  This is the most important data to be displayed.
 
+**Option 1 (For consideration)**  
+This option has the API return the total curations along with totals based on each type of curation.
+
+Gene
+``` 
+{
+  "curation": {
+    "gene": {
+    	"label": "ABC123",
+    	"curie": "HGNC:1234"  
+    },
+    "iri": "unique123-4567"
+  }
+}
+```
+
+Region
+``` 
+{
+  "curation": {
+    "region": {
+    	"label": "6p12 region (includes ABC123)",
+    	"curie": "6:157099063-157531913"  
+    },
+    "iri": "unique321-4567"
+}
+```
+
+**Sort Options**
+This column will have sort abilities.  The API should be able to accept a request to sort/re-sort the results.  The UX should have the ability to pass the field (key) and the type of sort (ascending or descending).
+- Sort by row 'label' (gene or region) in an ascending order
+- Sort by row 'label' (gene or region) in an descending order
 
 ### #6. Location
 
