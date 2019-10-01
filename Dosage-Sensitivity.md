@@ -30,7 +30,7 @@ The curation totals are displayed in a few areas.  On this page, figures display
 
 This page is seeking the following data to be returned to allow the totals to be displayed.
 
-NOTE: JSON structure, key, and labels are intended to facilitate the discussion. Final structure and examples will be replace the options below.
+> NOTE: JSON structure, key, and labels are intended to facilitate the discussion. Final structure and examples will be replace the options below.
 
 **Option 1 (For consideration)**  
 This option has the API return the total curations along with totals based on each type of curation.
