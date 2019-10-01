@@ -37,7 +37,7 @@ This option has the API return the total curations along with totals based on ea
 
 ``` 
 {
-  "curation-totals": {
+  "totals": {
     "total": "1000",
     "types": {
       "genes": "500",
@@ -46,18 +46,30 @@ This option has the API return the total curations along with totals based on ea
   }
 }
 ```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| totals | Placeholder - intended to provide context for the example |
+| totals>total | The total number of curations for both genes and regions. NOTE: this shouldn't include any hidden, private, or past versions of curations. This total should only be active and public curations  |
+| totals>types | Provides a object to organize two different types of curations and the totals  |
+| totals>types>genes | The total number of curations for genes. NOTE: this shouldn't include any hidden, private, or past versions of curations. This total should only be active and public curations  |
+| totals>types>regions | The total number of curations for genes. NOTE: this shouldn't include any hidden, private, or past versions of curations. This total should only be active and public curations  |
 
 **Option 2 (For consideration)**  
 This option has the API return the totals based on each type of curation.  The website will then take the data from the API to compute the total.
 
 ```
 {
-  "curation-totals": {
+  "totals": {
     "genes": "500",
     "regions": "500"
   }
 }
 ```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| totals | Placeholder - intended to provide context for the example |
+| totals>genes | The total number of curations for genes. NOTE: this shouldn't include any hidden, private, or past versions of curations. This total should only be active and public curations  |
+| totals>regions | The total number of curations for genes. NOTE: this shouldn't include any hidden, private, or past versions of curations. This total should only be active and public curations  |
 
 ### #3. &amp; #4. Filters &amp; Match Results
 This area of the user experience provide visitors with three key features
@@ -91,7 +103,7 @@ This option has the API return the total curations along with totals based on ea
 }
 ```
 | KEY | DESCRIPTION |
-|------|---|
+|-----|-------------|
 | curation | Placeholder - intended to provide context for the example |
 | curation>gene | They key informs the UX what type of curation  |
 | curation>gene>label | The label that will be used on the row. For a gene this will be the gene symbol. The DCI provides a label but the API should provide the label (gene symbol) that HGNC provides (which the curation should be linked) |
