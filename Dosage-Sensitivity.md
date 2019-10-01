@@ -35,29 +35,29 @@ NOTE: JSON structure, key, and labels are intended to facilitate the discussion.
 ** Option 1 (For consideration) **
 This option has the API return the total curations along with totals based on each type of curation.
 
-` 
-{  
-  "curation-totals": {  
-    "total": "1000",  
-    "types": {  
-      "genes": "500",  
-      "regions": "500"  
-    }  
-  }  
-}  
-`
+``` 
+{
+  "curation-totals": {
+    "total": "1000",
+    "types": {
+      "genes": "500",
+      "regions": "500"
+    }
+  }
+}
+```
 
 ** Option 2 (For consideration) **
 This option has the API return the totals based on each type of curation.
 
-` 
-{  
-  "curation-totals": {  
-    "genes": "500",  
-    "regions": "500"  
-  }  
-}  
-`
+```
+{
+  "curation-totals": {
+    "genes": "500",
+    "regions": "500"
+  }
+}
+```
 
 ### #3. Filters
 
