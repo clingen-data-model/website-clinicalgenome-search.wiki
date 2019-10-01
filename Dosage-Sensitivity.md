@@ -74,8 +74,9 @@ This option has the API return the totals based on each type of curation.  The w
 | totals>regions | The total number of curations for genes. NOTE: this shouldn't include any hidden, private, or past versions of curations. This total should only be active and public curations  |
 
 ***
-***
-***
+
+
+
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
 ### #3. &amp; #4. Filters &amp; Match Results
