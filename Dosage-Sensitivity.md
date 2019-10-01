@@ -91,6 +91,7 @@ This option has the API return the total curations along with totals based on ea
 }
 ```
 | KEY | DESCRIPTION |
+|------|---|
 | curation | Placeholder - intended to provide context for the example |
 | curation > gene | They key informs the UX what type of curation  |
 | curation > gene > label | The label that will be used on the row. For a gene this will be the gene symbol. The DCI provides a label but the API should provide the label (gene symbol) that HGNC provides (which the curation should be linked) |
@@ -113,6 +114,7 @@ This option has the API return the total curations along with totals based on ea
 }
 ```
 | KEY | DESCRIPTION |
+|-----|-------------|
 | curation | Placeholder - intended to provide context for the example |
 | curation > region | They key informs the UX what type of curation  |
 | curation > region > label | The label that will be used on the row. The DCI provides a label which the curator manually typed in.  This is why some labels may have () or other special characters |
