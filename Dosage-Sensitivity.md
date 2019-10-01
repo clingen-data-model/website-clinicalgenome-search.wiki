@@ -32,7 +32,7 @@ This page is seeking the following data to be returned to allow the totals to be
 
 NOTE: JSON structure, key, and labels are intended to facilitate the discussion. Final structure and examples will be replace the options below.
 
-**Option 1 (For consideration)** 
+**Option 1 (For consideration)**  
 This option has the API return the total curations along with totals based on each type of curation.
 
 ``` 
@@ -47,7 +47,7 @@ This option has the API return the total curations along with totals based on ea
 }
 ```
 
-**Option 2 (For consideration)** 
+**Option 2 (For consideration)**  
 This option has the API return the totals based on each type of curation.
 
 ```
