@@ -30,13 +30,31 @@ The curation totals are displayed in a few areas.  On this page, figures display
 
 This page is seeking the following data to be returned to allow the totals to be displayed.
 
-` hello world `
+NOTE: JSON structure, key, and labels are intended to facilitate the discussion. Final structure and examples will be replace the options below.
 
-> Hello worls
->> Another
->> This
->>> Going
-
+** Option 1 (For consideration) **
+This option has the API return the total curations along with totals based on each type of curation.
+` 
+{
+  "curation-totals": {
+    "total": "1000",
+    "types": {
+      "genes": "500",
+      "regions": "500"
+    }
+  }
+}
+`
+** Option 2 (For consideration) **
+This option has the API return the totals based on each type of curation.
+` 
+{
+  "curation-totals": {
+    "genes": "500",
+    "regions": "500"
+  }
+}
+`
 
 ### #3. Filters
 
