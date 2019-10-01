@@ -78,7 +78,7 @@ This block (column) informs the visitor the gene or region that the curation was
 **Option 1 (For consideration)**  
 This option has the API return the total curations along with totals based on each type of curation.
 
-####Gene
+#### Gene
 ``` 
 {
   "curation": {
@@ -97,7 +97,7 @@ This option has the API return the total curations along with totals based on ea
 | curation > gene > curie | The compact identifier for the gene (in this case).  For a gene this should be HGNC:XXXX |
 | curation > iri | The IRI to the specific curation.  This IRI should be a permanent IRI and not subject to change if the database reset/rebuilt |
 
-####Region
+#### Region
 ``` 
 {
   "curation": {
