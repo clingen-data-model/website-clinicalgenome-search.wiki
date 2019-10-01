@@ -93,10 +93,10 @@ This option has the API return the total curations along with totals based on ea
 | KEY | DESCRIPTION |
 |------|---|
 | curation | Placeholder - intended to provide context for the example |
-| curation->gene | They key informs the UX what type of curation  |
-| curation->gene->label | The label that will be used on the row. For a gene this will be the gene symbol. The DCI provides a label but the API should provide the label (gene symbol) that HGNC provides (which the curation should be linked) |
-| curation->gene->curie | The compact identifier for the gene (in this case).  For a gene this should be HGNC:XXXX |
-| curation->iri | The IRI to the specific curation.  This IRI should be a permanent IRI and not subject to change if the database reset/rebuilt |
+| curation>gene | They key informs the UX what type of curation  |
+| curation>gene>label | The label that will be used on the row. For a gene this will be the gene symbol. The DCI provides a label but the API should provide the label (gene symbol) that HGNC provides (which the curation should be linked) |
+| curation>gene>curie | The compact identifier for the gene (in this case).  For a gene this should be HGNC:XXXX |
+| curation>iri | The IRI to the specific curation.  This IRI should be a permanent IRI and not subject to change if the database reset/rebuilt |
 
 #### Region
 ``` 
@@ -116,13 +116,13 @@ This option has the API return the total curations along with totals based on ea
 | KEY | DESCRIPTION |
 |-----|-------------|
 | curation | Placeholder - intended to provide context for the example |
-| curation->region | They key informs the UX what type of curation  |
-| curation->region->label | The label that will be used on the row. The DCI provides a label which the curator manually typed in.  This is why some labels may have () or other special characters |
-| curation->region->curie | For a region this would be the genome build that is being prioritized.  This will be build (TBD GRCh37 or GRCh38) |
-| curation->region->build | Including the build values allows the UX to provide additional display options. |
-| curation->region->build->GRCH37 | The key informs the build and the value provides the coordinates |
-| curation->region->build->GRCH38 | The key informs the build and the value provides the coordinates |
-| curation->iri | The IRI to the specific curation.  This IRI should be a permanent IRI and not subject to change if the database reset/rebuilt |
+| curation>region | They key informs the UX what type of curation  |
+| curation>region>label | The label that will be used on the row. The DCI provides a label which the curator manually typed in.  This is why some labels may have () or other special characters |
+| curation>region>curie | For a region this would be the genome build that is being prioritized.  This will be build (TBD GRCh37 or GRCh38) |
+| curation>region>build | Including the build values allows the UX to provide additional display options. |
+| curation>region>build>GRCH37 | The key informs the build and the value provides the coordinates |
+| curation>region>build>GRCH38 | The key informs the build and the value provides the coordinates |
+| curation>iri | The IRI to the specific curation.  This IRI should be a permanent IRI and not subject to change if the database reset/rebuilt |
 
 **Sort Options**
 This column will have sort abilities.  The API should be able to accept a request to sort/re-sort the results.  The UX should have the ability to pass the field (key) and the type of sort (ascending or descending).
