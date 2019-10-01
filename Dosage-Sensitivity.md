@@ -131,7 +131,7 @@ This option has the API return the total curations along with totals based on ea
 | curation>region | They key informs the UX what type of curation  |
 | curation>region>label | The label that will be used on the row. The DCI provides a label which the curator manually typed in.  This is why some labels may have () or other special characters |
 | curation>region>curie | For a region this would be the genome build that is being prioritized.  This will be build (TBD GRCh37 or GRCh38) |
-| curation>region>build | Including the build values allows the UX to provide additional display options. |
+| location>region>build | Including the build values allows the UX to provide additional display options. Other builds would be added to this object |
 | curation>region>build>GRCH37 | The key informs the build and the value provides the coordinates |
 | curation>region>build>GRCH38 | The key informs the build and the value provides the coordinates |
 | curation>iri | The IRI to the specific curation.  This IRI should be a permanent IRI and not subject to change if the database reset/rebuilt |
@@ -142,18 +142,147 @@ This column will have sort abilities.  The API should be able to accept a reques
 - Sort by row 'label' (gene or region) in an descending order
 
 ### #6. Location
+It is very important to the user community to provide them context of where this gene or region is by displaying genomic coordinates.
+``` 
+{
+  "location": {
+    "build": {
+      "GRCH37": "6:157099063-157531913",
+      "GRCH38": "6:157090063-157501913"
+    }
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| location | Placeholder - intended to provide context for the example |
+| location>build | Including the build values allows the UX to provide additional display options. Other builds would be added to this object |
+| curation>build>GRCH37 | The key informs the build and the value provides the coordinates |
+| curation>build>GRCH38 | The key informs the build and the value provides the coordinates |
 
 
 ### #7. Haploinsufficiency Score
-
+This Haploinsufficiency Score is the score that ClinGen's Dosage Sensitivity curation assertion.  This Haploinsufficiency is not related in anyway to the %HI value outlined later in this document. This Haploinsufficiency Score is provided by the DSI.
+``` 
+{
+  "haploinsufficiency": {
+    "score": "0",
+    "label": "No Evidence",
+    "curie": "cg:dsi:1234"
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| haploinsufficiency | Placeholder - intended to provide context for the example |
+| haploinsufficiency>score | This is the numeric score that was assigned in the DSI. |
+| haploinsufficiency>label | This is the human readable score that the numeric score reflects. |
+| haploinsufficiency>curie | TBD: It is unknown if the API will have a permanent references to a haploinsufficiency score object.  If so, having a CURIE assigned allows the UX to handle difference references and possible future queries. |
 
 ### #8. Triplosensitivity Score
-
+This Triplosensitivity Score is the score that ClinGen's Dosage Sensitivity curation assertion and is provided by the DSI.
+``` 
+{
+  "triplosensitivity": {
+    "score": "0",
+    "label": "No Evidence",
+    "curie": "cg:dsi:1234"
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| triplosensitivity | Placeholder - intended to provide context for the example |
+| triplosensitivity>score | This is the numeric score that was assigned in the DSI. |
+| triplosensitivity>label | This is the human readable score that the numeric score reflects. |
+| triplosensitivity>curie | TBD: It is unknown if the API will have a permanent references to a triplosensitivity score object.  If so, having a CURIE assigned allows the UX to handle difference references and possible future queries. NOTE: It would be curious to know if shared scores, like 0, would need to have different CURIEs for each type (Triplosensitivity or Haploinsufficiency).  This may not be needed but it would be good to check. |
 
 ### #9. Other curation by ClinGen
+This block (column) allows the user to quickly see if other curations have been done by ClinGen for this gene or region (region would be exact match, touching, or contained within).
+
+> NOTE: At this time this feature is not possible because the API doesn't have all of ClinGen's curations
+
+``` 
+{
+  "clingen": {
+    "total": "3",
+    "activity": {
+      "actionability": [
+        {
+          "iri": "unique321-4567",
+          "gene": {
+            "curie": "HGNC:1234",
+            "label": "ABC123"
+          },
+          "disease": {
+            "curie": "MONDO:1234",
+            "label": "XZY Disease"
+          },
+          "moi": {
+            "curie": "HP:1234",
+            "label": "Autosomal Dominant"
+          }
+        },
+        {
+          "iri": "unique321-4567",
+          "region": {
+            "curie": "6:157099063-157531913",
+            "label": "6:157099063-157531913"
+          },
+          "disease": {
+            "curie": "MONDO:1234",
+            "label": "XZY Disease"
+          },
+          "moi": {
+            "curie": "HP:1234",
+            "label": "Autosomal Dominant"
+          }
+        }
+      ],
+      "gene-validity": [
+        {
+          "iri": "unique321-4567",
+          "gene": {
+            "curie": "HGNC:1234",
+            "label": "ABC123"
+          },
+          "region": {
+            "curie": "6:157099063-157531913",
+            "label": "6:157099063-157531913"
+          },
+          "disease": {
+            "curie": "MONDO:1234",
+            "label": "XZY Disease"
+          },
+          "moi": {
+            "curie": "HP:1234",
+            "label": "Autosomal Dominant"
+          }
+        }
+      ]
+    }
+  }
+}
+```
+| KEY | DESCRIPTION |
+|-----|-------------|
+| clingen | Placeholder - intended to provide context for the example |
+| clingen>total | The total number of active (publicly available) curations other curation activities.  This number should exclude curations for Dosage |
+| clingen>activity | This object contains all of the curation activities that have done curations |
+| clingen>activity>XXXXXXXX[] | The key informs the curation activity and the array allows one or more curations to be provided. |
+| clingen>activity>XXXXXXXX>iri | This is the IRI to allow the UX to link directly to the curation |
+| clingen>activity>XXXXXXXX>gene | The gene symbol NOTE: this could be derived from other data in the main object if needed |
+| clingen>activity>XXXXXXXX>gene>curie | The compact IRI for the gene |
+| clingen>activity>XXXXXXXX>gene>label | The gene symbol |
+| clingen>activity>XXXXXXXX>region>curie | The compact IRI for the region |
+| clingen>activity>XXXXXXXX>region>label | The region coordinates |
+| clingen>activity>XXXXXXXX>disease>curie | The compact IRI for the condition |
+| clingen>activity>XXXXXXXX>disease>label | The disease label |
+| clingen>activity>XXXXXXXX>moi>curie | The compact IRI for the mode of inheritance |
+| clingen>activity>XXXXXXXX>moi>label | The mode of inheritance label |
 
 
-### #10. OMIM Morbid 
+### #10. OMIM Morbid
 
 
 ### #11. OMIM
