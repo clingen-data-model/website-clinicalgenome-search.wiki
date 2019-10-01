@@ -13,11 +13,24 @@ THIS IS A TEST - From Local
 ***
 
 # Curation List
+The Dosage Sensitivity Curation List acts the primary page for summary information about Dosage's curations to be listed.  This page will support the ability to do the following...
 
-## Diagram
+- Provide visitors key summary facts about curations
+- List all of the curations
+- Provide a paginated list of all of the curations
+- Allow visitors to "search" and "filter" Dosage curations 
+- Provide visitors ways to "sort" curations (all or matched)
+- Provide helpful insights about other ClinGen curation activities
+- Provide information from external resources to assist visitors
+
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
 ### #1. + #2. Curation Totals
+The curation totals are displayed in a few areas.  On this page, figures displayed are totals for all of the curations done by dosage, regardless of filter, sort, or pagination configuration.  
+
+This page is seeking the following data to be returned to allow the totals to be displayed.
+
+` hello world `
 
 
 ### #3. Filters
