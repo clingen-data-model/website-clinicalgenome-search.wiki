@@ -11,8 +11,8 @@ The Dosage Sensitivity Curation List acts the primary page for summary informati
 ***
 
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
-
 # #1. + #2. Curation Totals
+
 The curation totals are displayed in a few areas.  On this page, figures displayed are totals for all of the curations done by dosage, regardless of filter, sort, or pagination configuration.  
 
 This page is seeking the following data to be returned to allow the totals to be displayed.
@@ -60,11 +60,9 @@ This option has the API return the totals based on each type of curation.  The w
 
 ***
 
-
-
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
-
 # #3. &amp; #4. Filters &amp; Match Results
+
 This area of the user experience provide visitors with three key features
 - The ability to see the filter that was set (Teal badge)
 - The quick ability to remove a filter [x]
@@ -78,9 +76,10 @@ This area of the user experience provide visitors with three key features
 - The API should return the filters that were used along with the results.  This ensures the the UX display reflects the filters the API used.  If filters were not used or not available the UX would be able to info the user and log the discrepancy for review.
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #5. Gene/Region
+
 This block (column) informs the visitor the gene or region that the curation was performed for.  This is the most important data to be displayed. This block is also the main clickable area for users to continue to the curation details.
 
 **Option 1 (For consideration)**  
@@ -138,9 +137,10 @@ This column will have sort abilities.  The API should be able to accept a reques
 - Sort by row 'label' (gene or region) in an descending order
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #6. Location
+
 It is very important to the user community to provide them context of where this gene or region is by displaying genomic coordinates.
 ``` 
 {
@@ -160,9 +160,10 @@ It is very important to the user community to provide them context of where this
 | curation>build>GRCH38 | The key informs the build and the value provides the coordinates |
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #7. Haploinsufficiency Score
+
 This Haploinsufficiency Score is the score that ClinGen's Dosage Sensitivity curation assertion.  This Haploinsufficiency is not related in anyway to the %HI value outlined later in this document. This Haploinsufficiency Score is provided by the DSI.
 ``` 
 {
@@ -181,9 +182,10 @@ This Haploinsufficiency Score is the score that ClinGen's Dosage Sensitivity cur
 | haploinsufficiency>curie | TBD: It is unknown if the API will have a permanent references to a haploinsufficiency score object.  If so, having a CURIE assigned allows the UX to handle difference references and possible future queries. |
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #8. Triplosensitivity Score
+
 This Triplosensitivity Score is the score that ClinGen's Dosage Sensitivity curation assertion and is provided by the DSI.
 ``` 
 {
@@ -202,9 +204,10 @@ This Triplosensitivity Score is the score that ClinGen's Dosage Sensitivity cura
 | triplosensitivity>curie | TBD: It is unknown if the API will have a permanent references to a triplosensitivity score object.  If so, having a CURIE assigned allows the UX to handle difference references and possible future queries. NOTE: It would be curious to know if shared scores, like 0, would need to have different CURIEs for each type (Triplosensitivity or Haploinsufficiency).  This may not be needed but it would be good to check. |
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #9. Other curation by ClinGen
+
 This block (column) allows the user to quickly see if other curations have been done by ClinGen for this gene or region (region would be exact match, touching, or contained within).
 
 > NOTE: At this time this feature is not possible because the API doesn't have all of ClinGen's curations
@@ -289,9 +292,10 @@ This block (column) allows the user to quickly see if other curations have been 
 | clingen>activity>XXXXXXXX[]>moi>label | The mode of inheritance label |
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #10. OMIM Morbid
+
 This reflects if OMIM if this gene existing in OMIM's Mordid Map. This is helpful for users to know because to allows them to quickly reveal if this gene has relationship(s) with a phenotype.  
 
 The UX will count the number of morbid in the array.
@@ -327,9 +331,10 @@ The UX will count the number of morbid in the array.
 | morbid[]>label | The OMIM disease name |
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #11. OMIM
+
 This reflects if OMIM if this gene is in OMIM.
 
 > This will be interesting to understand how the API wants to provide this data to support the users request since OMIM data has not been available in the past.  
@@ -353,9 +358,10 @@ The UX will check if this OMIM data is available.
 | morbid>label | The OMIM gene name |
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #12. DECIPER Haploinsufficiency Score (HI index)
+
 This data is available from Decipher (link below) and the API should use updated knowledge from decipher.
 
 ```
@@ -384,9 +390,10 @@ Decipher has over 17,000 protein coding genes have been scored according to thei
 https://decipher.sanger.ac.uk/about#downloads/data
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #13. ExAC Loss Intolerance (pLI)
+
 This data is generated by Exome Aggregation Consortium (ExAC) and the API should use updated knowledge from decipher.  It looks that the data is available at ftp://ftp.broadinstitute.org/pub/ExAC_release/release0.3.1/manuscript_data/
 
 ```
@@ -438,13 +445,15 @@ http://exac.broadinstitute.org/
 | dates>last_reviewed | The date the curation was last reviewed |
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #15. Curation Rows - Gene &amp; Regions
+
 Each curation will be displayed as a row (or other form factor).  The API should be formatted in a way that is easy to loop through each block of curation data.  Not every data-point outlined above will be needed or available for each curation.
 
 ***
-[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 
+[![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
 # #17. Pagination
+
 The API needs to provide ways to paginate the data that is returned.  This pagination process should have the ability to define the number of records that the user would like displayed.  The APIs pagination functions also need to support how a user will sort/filter the results.
