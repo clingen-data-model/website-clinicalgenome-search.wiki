@@ -1,13 +1,12 @@
-The purpose of this page is to outline the main pages and core features each page contains. 
-THIS IS A TEST - From Local
+The ClinGen Dosage Sensitivity curation process collects evidence supporting/refuting the haploinsufficiency and triplosensitivity of genes and genomic regions.
 
 ***
 
 **Table of contents**
-- [Curation List](#Curation-List)
-- [Curation Details](#Curation-Details)
-- [Reports](#Reports)
-- [Stats](#Stats)
-- [Downloads](#Downloads)
+- [Curation List](Dosage-Sensitivity-List)  
+- [Curation Details](Dosage-Sensitivity-Details)  
+- [Reports](Dosage-Sensitivity-Reports)  
+- [Stats](Dosage-Sensitivity-Stats)  
+- [Downloads](Dosage-Sensitivity-Downloads)  
 
 ***
