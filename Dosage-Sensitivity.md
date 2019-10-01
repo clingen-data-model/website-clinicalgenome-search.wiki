@@ -34,6 +34,7 @@ NOTE: JSON structure, key, and labels are intended to facilitate the discussion.
 
 ** Option 1 (For consideration) **
 This option has the API return the total curations along with totals based on each type of curation.
+
 ` 
 {
   "curation-totals": {
@@ -45,8 +46,10 @@ This option has the API return the total curations along with totals based on ea
   }
 }
 `
+
 ** Option 2 (For consideration) **
 This option has the API return the totals based on each type of curation.
+
 ` 
 {
   "curation-totals": {
