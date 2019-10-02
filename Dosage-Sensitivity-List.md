@@ -8,6 +8,8 @@ The Dosage Sensitivity Curation List acts the primary page for summary informati
 - Provide helpful insights about other ClinGen curation activities
 - Provide information from external resources to assist visitors
 
+> NOTE: JSON structure, key, and labels are intended to facilitate the discussion. Final structure and examples will be replace the options below.
+
 ***
 
 [![Dosage Sensitivity Curation List](images/searchv4-dosage-index-results-rev1/Slide1.jpeg)](images/searchv4-dosage-index-results-rev1/Slide1.jpeg "View Larger")
@@ -16,8 +18,6 @@ The Dosage Sensitivity Curation List acts the primary page for summary informati
 The curation totals are displayed in a few areas.  On this page, figures displayed are totals for all of the curations done by dosage, regardless of filter, sort, or pagination configuration.  
 
 This page is seeking the following data to be returned to allow the totals to be displayed.
-
-> NOTE: JSON structure, key, and labels are intended to facilitate the discussion. Final structure and examples will be replace the options below.
 
 **Option 1 (For consideration)**  
 This option has the API return the total curations along with totals based on each type of curation.
@@ -90,8 +90,8 @@ This option has the API return the total curations along with totals based on ea
 {
   "curation": {
     "gene": {
-    	"label": "ABC123",
-    	"curie": "HGNC:1234"  
+      "label": "ABC123",
+      "curie": "HGNC:1234"  
     },
     "iri": "unique123-4567"
   }
