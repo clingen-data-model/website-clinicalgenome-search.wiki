@@ -8,6 +8,8 @@ The Dosage Sensitivity Curation List acts the primary page for summary informati
 - Provide helpful insights about other ClinGen curation activities
 - Provide information from external resources to assist visitors
 
+***
+
 > NOTE: JSON structure, key, and labels are intended to facilitate the discussion. Final structure and examples will be replace the options below.
 
 ***
